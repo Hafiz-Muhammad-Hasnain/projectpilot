@@ -1,0 +1,30 @@
+@import '../node_modules/mini.css/dist/mini-default.min.css';
+
+form {
+  min-width: 300px;
+}
+
+/* Add these styles for centering */
+html,
+body,
+#root,
+.container,
+.center-page {
+  height: 100%;
+}
+
+.center-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Add navigation styles */
+header {
+  height: 5.1875rem;
+}
+
+a.button.active {
+  border: 1px solid var(--fore-color);
+}
